@@ -61,9 +61,9 @@ Foi utilizada a plataforma Google Colab com Python e as bibliotecas Pandas, Matp
 
 <img width="1311" height="684" alt="image" src="https://github.com/user-attachments/assets/a7c42372-082c-4ca7-ac52-40aeae45cd27" />
 
-# Regressão Linear
+# Relação entre Horas de Estudo e Nota da Prova
 
-*Análise da relação entre horas de estudo e notas em provas, utilizando regressão linear e gráfico de dispersão em uma planilha.*
+*O gráfico apresenta a relação entre as horas de estudo e a pontuação obtida na prova. É possível perceber que os alunos que estudaram por mais tempo geralmente conseguiram notas maiores, mostrando que o tempo de estudo pode influenciar no desempenho.*
 
 <img width="1462" height="758" alt="image" src="https://github.com/user-attachments/assets/9d3cef4b-a054-45b0-97a7-3068888a0a56" />
 
@@ -80,7 +80,9 @@ Foi utilizada a plataforma Google Colab com Python e as bibliotecas Pandas, Matp
 
 <img width="1666" height="759" alt="image" src="https://github.com/user-attachments/assets/a6fa5e6a-3646-4fbc-bb12-6c8c40cb9828" />
 
-# Planilha de datas - Investimentos 
+# Análise dos Investimentos no Estado de São Paulo
+
+*Essa planilha mostra os investimentos anunciados no estado de São Paulo ao longo dos anos. Nela, podemos identificar as empresas, os municípios, as regiões e os setores que receberam investimentos. Com esses dados, conseguimos analisar onde estão acontecendo mais investimentos e entender melhor o desenvolvimento econômico das diferentes regiões.*
 
 <img width="1161" height="653" alt="image" src="https://github.com/user-attachments/assets/65e7a943-079f-4dcd-be67-f61203c76e92" />
 
