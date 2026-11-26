@@ -76,7 +76,7 @@ Foi utilizada a plataforma Google Colab com Python e as bibliotecas Pandas, Matp
 
 # Gráfico dispersão - comparação das médias dos homens e das mulheres
 
-*O gráfico mostra uma forte relação entre a idade média dos homens e das mulheres ao casar.*
+*O gráfico apresenta uma comparação entre a média dos homens e das mulheres. Podemos observar que os homens possuem médias maiores que as mulheres. Além disso, os pontos mostram uma tendência crescente, indicando que, conforme a média dos homens aumenta, a das mulheres também tende a aumentar. A linha de tendência ajuda a visualizar essa relação entre os dados.*
 
 <img width="1666" height="759" alt="image" src="https://github.com/user-attachments/assets/a6fa5e6a-3646-4fbc-bb12-6c8c40cb9828" />
 
