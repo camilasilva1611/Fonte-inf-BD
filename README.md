@@ -84,6 +84,10 @@ Foi utilizada a plataforma Google Colab com Python e as bibliotecas Pandas, Matp
 
 <img width="1161" height="653" alt="image" src="https://github.com/user-attachments/assets/65e7a943-079f-4dcd-be67-f61203c76e92" />
 
+# Aplicação do Power BI para Aprimoramento
 
+*Concluí pela Escola Nacional de Administração Pública - ENAP o curso de Aplicação do Power BI para Aprimoramento da Gestão (Turma NOV/2026).*
+
+<img width="1127" height="791" alt="image" src="https://github.com/user-attachments/assets/0d9e2d79-1c9a-427d-a49b-750bacbeaed3" />
 
 
