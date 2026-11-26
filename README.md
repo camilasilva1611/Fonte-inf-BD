@@ -51,7 +51,7 @@ Apresentação sobre "Quem somos nós?"
 
 # Etapa 2 — Regressão Linear no Google Colab
 
-Foi utilizada a plataforma Google Colab com Python e as bibliotecas Pandas, Matplotlib e Scikit-learn para realizar o tratamento dos dados e aplicar um modelo de regressão linear. Os resultados identificaram uma correlação positiva entre o tempo de estudo e o desempenho acadêmico, com R² de 60,33%, demonstrando a aplicação prática de análise de dados, estatística e modelagem preditiva.
+*Foi utilizada a plataforma Google Colab com Python e as bibliotecas Pandas, Matplotlib e Scikit-learn para realizar o tratamento dos dados e aplicar um modelo de regressão linear. Os resultados identificaram uma correlação positiva entre o tempo de estudo e o desempenho acadêmico, com R² de 60,33%, demonstrando a aplicação prática de análise de dados, estatística e modelagem preditiva.*
 
 <img width="1004" height="578" alt="image" src="https://github.com/user-attachments/assets/56411c46-1448-4446-933c-8e8a8e1e03a4" />
 
